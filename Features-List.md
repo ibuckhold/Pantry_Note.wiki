@@ -6,11 +6,7 @@
 
 ***
 
-# 2. Hosting on Heroku
-
-***
-
-# 3. Pantry
+# 2. Pantry
 ### a. Be able to create an ingredient to save into my pantry 
 ### b. Be able to delete an ingredient from my pantry
 ### c. Edit an ingredient in my pantry
@@ -18,7 +14,7 @@
 
 ***
 
-# 4. Recipes
+# 3. Recipes
 ### a. Be able to create a recipe with ingredients (included or not included in my pantry)
 ### b. Be able to delete a recipe
 ### c. Be able to edit a recipe and the ingredients inside
@@ -26,14 +22,14 @@
 
 ***
 
-# 5. Recipe Feed Page
+# 4. Recipe Feed Page
 ### a. Shows a feed page of all the recipes that user's have created
 ### b. Click on a recipe to see it's ingredients
 ### c. Save a recipe on the feed page to user's profile
 
 ***
 
-# 6. Search
+# 5. Search
 ### a. Search through tags associated as selection, by default searches all tags
 ### b. Tags
    * recipes
@@ -41,12 +37,16 @@
 
 ***
 
-# 7. Production README
+# 6. Production README
 ### a. Brief explanation of what the app is and does
 ### b. How to start development environment
 ### c. Technologies used
 ### d. Link to live site
 ### e. Link to Wiki docs
+
+***
+
+# 7. Hosting on Heroku
 
 ***
 
