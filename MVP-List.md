@@ -52,3 +52,5 @@
 
 8. Bonus Features
 ### a. Tagging recipes by diet and origin (ex: Vegetarian, Gluten-Free, Indian, French)
+### b. Conversions for measurement amounts
+### c. Suggestions for recipes based on my pantry
