@@ -1,10 +1,9 @@
 # 1. New account creation, log in, log out, and guest/demo login
-### Users can sign up, log in, and log out.
-### Users can use a demo log in to try the site.
-### Users can't use certain features without logging in.
-### Logged in users are directed to their Lists.
-### Logged out users are directed to a sign up page.
-### Logged in users can delete their account and be redirected to landing page.
+### a. Users can sign up, log in, and log out.
+### b. Users can use a demo log in to try the site.
+### c. Users can't use certain features without logging in.
+### d. Logged out users are directed to a sign up page.
+### e. Logged in users can delete their account and be redirected to landing page.
 
 ***
 
@@ -12,21 +11,18 @@
 
 ***
 
-# 3.Tasks
-### a. be able to create a task with Optionals (Due Date, List, priority, Tag other users)
-### b. be able to delete a task
-### c. be able to complete a task (log data on "completed Tasks", check boxes to interact with multiple tasks at once)
-### d. be able to mark a task as in progress
-### e. assign tasks to different users (BONUS via Tag, many to many)
-### f. edit a task
+# 3. Pantry
+### a. be able to create an item to save into my pantry 
+### b. be able to delete an item from my pantry
+### c. be able to save the amount of ingredient in my pantry
+### d. edit an item in my pantry
 
 ***
 
-# 4.Lists 
-### a. be able to create a List with Optional Attributes (Due Date, priority, Tag users)
-### b. be able to delete a List
-### c. be able to complete a List (Log data on "completed Lists" once 100% complete)
-### d. be able to edit a List and attribute/tasks.
+# 4. Recipes
+### a. be able to create a recipe that includes ingredients (included or not included in my pantry)
+### b. be able to delete a recipe
+### c. be able to edit a recipe and the ingredients inside
 ### e. be able to indicate a List current progress
 ### f. have Tasks show that exist inside a Task.
 ### g. landing page for a logged in User is the "All Tasks" List.
