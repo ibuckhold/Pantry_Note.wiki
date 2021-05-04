@@ -42,15 +42,15 @@
 ***
 
 # 7. Production README
-### Brief explanation of what the app is and does
-### How to start development environment
-### Technologies used
-### Link to live site
-### Link to Wiki docs
+### a. Brief explanation of what the app is and does
+### b. How to start development environment
+### c. Technologies used
+### d. Link to live site
+### e. Link to Wiki docs
 
 ***
 
-8. Bonus Features
+# 8. Bonus Features
 ### a. Tagging recipes by diet and origin (ex: Vegetarian, Gluten-Free, Indian, French)
 ### b. Conversions for measurement amounts
 ### c. Suggestions for recipes based on my pantry
