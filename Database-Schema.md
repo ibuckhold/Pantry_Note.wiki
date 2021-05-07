@@ -1,1 +1,1 @@
-![](https://github.com/ibuckhold/Capstone/blob/main/CapstoneSchema.png)
+![](https://github.com/ibuckhold/Capstone/blob/main/Capstone.png)
